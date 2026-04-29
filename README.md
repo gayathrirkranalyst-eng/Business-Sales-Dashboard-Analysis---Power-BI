@@ -1,4 +1,4 @@
-**Business-Sales-Dashboard-Analysis---Power-BI**
+**Business-Sales-Dashboard-Analysis-Power-BI**
 
 **Repository Description**
 
@@ -12,34 +12,51 @@ It helps monitor revenue, quantity sold, profit margins, regional trends, custom
 **Objectives**
 
   Analyze overall sales performance
+  
   Track revenue and quantity sold
+  
   Compare product category profitability
+  
   Identify top-performing regions
+  
   Understand customer segment behavior
+  
   Monitor payment methods and sales channels
   
 **Dashboard Features**
 
 The dashboard includes:
+
   Revenue performance overview
+  
   Profit margin by product category
+  
   Quantity sold by region
+  
   Customer segment comparison
+  
   Sales channel analysis
+  
   Payment method insights
+  
   Interactive slicers and filters
   
 **Tools Used**
 
   Microsoft Excel / Power BI
+  
   Pivot Tables / Data Modeling
+  
   Charts & Visualizations
+  
   KPI Reporting
   
 **Key Metrics**
 
 Total Revenue: ₹47,947
+
 Quantity Sold: 5,044
+
 Average Profit Margin: 21%
 
 **Conclusion**
