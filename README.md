@@ -1,5 +1,6 @@
 **Business-Sales-Dashboard-Analysis---Power-BI**
-Repository Description
+
+**Repository Description**
 Interactive Business Sales Dashboard project built using Excel/BI tools to analyze revenue, profit margins, sales quantity, customer segments, payment methods, regions, and sales channels for better business decision-making.
 
 **Project Overview**
